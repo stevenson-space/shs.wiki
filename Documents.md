@@ -1,4 +1,4 @@
-# Documents
+# Documentation
 The [documents page](https://stevenson.space/documents) provides textbooks and other class resources. Documents are stored in `documents.json` and have the fields `title`, `link`, `size` and `date_modified`. 
 
 The `date_modified` field should be set to the current date whenever a book is added or confirmed to still be in use. Documents that have a very old `date_modified` may be due for confirmation of continued-use by students. 
