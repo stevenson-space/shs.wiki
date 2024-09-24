@@ -1,3 +1,5 @@
+# Documentation
+
 Updating Stevenson.Space lunch has been quite the battle for many years. Prior to LLMs, we would manually OCR the lunch menu PDF, and stick a CSV file into a custom parser that would spit out a fancy JSON file for the site to read. Now, with ChatGPT and Claude, this has become a lot easier.
 
 So you don't have to set up an API account (and pay), it is best to use an online interface for menu parsing, such as [chatgpt.com](https://chatgpt.com) or [claude.ai](https://claude.ai). Upload the latest lunch menu as a PDF attachment to your message, and use the following prompt:
