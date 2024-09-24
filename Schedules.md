@@ -5,7 +5,7 @@
 - **Schedule Type**: the type of schedule dependent on which day it is (i.e. `Standard Schedule`, `Late Arrival`, `Activity Period`, etc.)
 - **Schedule Mode**: user-selectable schedule that can apply on any given day (i.e. `Normal`, `Half Periods`). Different schedule modes can be specified based on the schedule type, for example on Late Arrival days there are no half periods, so the `Half Periods` schedule mode doesn't exist.
 
-**_NEW!_** When updating schedules, ensure that you also update the specific PWC hours at `/components/cards/PwcCard.vue`, with the schedule found at [d125.org](https://www.d125.org/student-life/patriot-wellness-center).
+### **_NEW!_** When updating schedules, ensure that you also update the specific PWC hours at `/components/cards/PwcCard.vue`, with the schedule found at [d125.org](https://www.d125.org/student-life/patriot-wellness-center).
 
 ## Format of `schedules.json`
 
