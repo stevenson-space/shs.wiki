@@ -37,6 +37,6 @@ JSON output with no extraneous text or wrappers:
 
 _**You MUST check the LLM's output for mistakes.**_ There may be some manual editing to be done. If you have a better prompt, feel free to share it with us!
 
-From there, you can copy and paste the __**edited**__ output into `/data/lunch.json`. Run `npm run dev` and check that everything looks good!
+From there, you can copy and paste the _**edited**_ output into `/data/lunch.json`. Run `npm run dev` and check that everything looks good!
 
 We wish there was an easier way to do this. School bureaucracy has denied us this opportunity many times, so we have to resort to this :(
