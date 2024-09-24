@@ -1,5 +1,3 @@
-#### *Note: Documentation is still a work in progress. Will be improved and organized into pages "soon"*
-
 # Documentation
 
 ### Definitions
